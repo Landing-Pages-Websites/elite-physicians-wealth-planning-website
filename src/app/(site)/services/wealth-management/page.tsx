@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { PageShell } from "@/components/pages/page-shell";
-import { getPage, metaTitle } from "@/lib/pages";
+import { getPage } from "@/lib/pages";
 
 const ROUTE = "/services/wealth-management";
 
 const PAGE = getPage(ROUTE);
 
 export const metadata: Metadata = {
-  title: metaTitle(PAGE),
+  title: { absolute: PAGE.title },
   description: PAGE.description,
   alternates: { canonical: ROUTE },
 };
