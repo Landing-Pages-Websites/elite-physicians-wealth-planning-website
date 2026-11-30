@@ -1883,6 +1883,48 @@
         },
         {
           "eyebrow": null,
+          "heading": "Physician Risk Protection FAQs",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [],
+          "items": []
+        },
+        {
+          "eyebrow": null,
+          "heading": "What risks should physicians review beyond malpractice coverage?",
+          "level": 3,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Malpractice coverage addresses professional liability, but a broader review may also consider income protection, life and disability coverage, personal liability, long-term care, emergency liquidity, and business continuity. For practice owners, key-person, business overhead expense, buy-sell funding, cyber, and other operational exposures may also deserve attention. The right priorities depend on your household, practice, policy terms, and professional advice."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": null,
+          "heading": "How often should disability and life coverage be reviewed?",
+          "level": 3,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Review coverage when your income, role, family responsibilities, health, debt, ownership, or policy terms change, and revisit it as part of broader planning conversations. There is no single schedule that fits every physician. A review can help identify whether existing policies, exclusions, limits, and beneficiaries still align with your current circumstances; consult your qualified insurance and tax professionals before changing coverage."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": null,
+          "heading": "Can risk planning coordinate with retirement and practice planning?",
+          "level": 3,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Yes. Risk decisions can affect how you protect income, sequence retirement accounts, preserve practice continuity, and prepare for ownership or succession changes. Coordinating these questions with retirement, wealth, tax-strategy, practice and business, and legacy planning can help keep the overall strategy connected. The information here is educational and does not replace individualized advice from qualified professionals."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": null,
           "heading": "Each pillar connects to the others",
           "level": 2,
           "href": null,
