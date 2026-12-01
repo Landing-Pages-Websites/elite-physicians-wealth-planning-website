@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import { PageShell } from "@/components/pages/page-shell";
-import { getPage, metaTitle } from "@/lib/pages";
+import { getPage } from "@/lib/pages";
 
 const ROUTE = "/who-we-serve/crnas-nps-pas";
 
-const PAGE = getPage(ROUTE);
 
 export const metadata: Metadata = {
-  title: metaTitle(PAGE),
-  description: PAGE.description,
+  title: { absolute: "Financial Planning for CRNAs, NPs & PAs | Elite Physicians" },
+  description:
+    "Coordinated financial planning for CRNAs, NPs, and PAs covering taxes, benefits, retirement, investments, protection, and long-term goals.",
   alternates: { canonical: ROUTE },
 };
 
