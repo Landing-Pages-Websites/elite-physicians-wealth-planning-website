@@ -559,6 +559,24 @@
         ]
       },
       {
+        "eyebrow": "Resident-to-Attending Checklist",
+        "heading": "Financial decisions to revisit before your first attending role",
+        "level": 2,
+        "href": null,
+        "pending": false,
+        "paras": [
+          "Moving from residency or fellowship into an attending role can change your compensation, benefits, taxes, and student-loan choices at the same time. Before signing or starting a new position, organize the decisions below so each one is considered in the context of the others.",
+          "Your choices will depend on your contract, household, loan program, benefits, and professional advice. A financial planning conversation can help you identify questions for the employer, tax professional, insurance professional, or legal advisor."
+        ],
+        "items": [
+          "Offer and benefits review: compare compensation structure, call pay, partnership or ownership terms, employer retirement plans, health coverage, and other benefits before choosing between opportunities.",
+          "Student-loan and tax decisions: revisit PSLF or other repayment paths, income-driven repayment details, withholding, moonlighting or 1099 income, and how retirement contributions interact with the broader tax and loan picture.",
+          "Disability coverage: review employer-provided and individual coverage, definitions, exclusions, and portability so you understand how a role change affects income protection.",
+          "Emergency reserves: reset your cash-flow plan for relocation, delayed first paychecks, taxes, loan payments, and other transition costs before increasing lifestyle commitments.",
+          "First retirement contributions: understand the new plan's match, vesting, contribution options, and any 401(k), 403(b), 457, defined benefit, or cash balance features, then choose an initial contribution strategy that fits your cash flow and loan decisions."
+        ]
+      },
+      {
         "eyebrow": "Resources",
         "heading": null,
         "level": 2,
