@@ -93,7 +93,7 @@ export function PageSection({
               </ul>
             ) : null}
 
-            <AfterParas paras={lead?.after} size="l" />
+            <AfterParas paras={lead?.after} inlineLinks={lead?.inlineLinks} size="l" />
 
             {subsections.length ? (
               <ul
@@ -137,9 +137,11 @@ function ProfilePhoto({ slug }: { slug: string }): React.JSX.Element | null {
 /** Paragraphs the source sets after a list, under the same heading. */
 function AfterParas({
   paras,
+  inlineLinks,
   size,
 }: {
   paras?: readonly string[];
+  inlineLinks?: readonly { readonly label: string; readonly href: string }[];
   /** "l" in a band's own column, "m" inside an h3 subsection. */
   size: "l" | "m";
 }): React.JSX.Element | null {
@@ -149,7 +151,7 @@ function AfterParas({
     <div className={`max-w-[68ch] ${size === "l" ? "mt-7" : "mt-3"}`}>
       {paras.map((para) => (
         <p key={para} className={`font-body text-charcoal not-first:mt-4 ${type}`}>
-          {para}
+          {renderInlineLinks(para, inlineLinks)}
         </p>
       ))}
     </div>
