@@ -44,6 +44,7 @@ export function PageHero({
   trail,
   image,
   action,
+  secondary,
 }: {
   page: PageContent;
   trail?: readonly { href: string; label: string }[];
@@ -55,6 +56,8 @@ export function PageHero({
   image?: HeroImage;
   /** A page whose handoff puts its primary action in the hero (the practice pages). */
   action?: { readonly href: string; readonly label: string };
+  /** A quieter second link set beside the primary action (the tax planning page's process link). */
+  secondary?: { readonly href: string; readonly label: string };
 }): React.JSX.Element {
   const scene = image && !image.plate ? image : undefined;
   const plate = image?.plate ? image : undefined;
@@ -132,19 +135,39 @@ export function PageHero({
             ) : null}
 
             {action ? (
-              <a
-                data-mega-cta="hero-primary"
-                href={action.href}
-                className="va-reveal mt-9 inline-flex min-h-12 max-w-full items-center rounded-sm bg-gold px-7 py-3 font-body text-[14px] leading-snug font-semibold text-ink transition-[background-color,transform] duration-200 hover:-translate-y-px hover:bg-gold-hover active:translate-y-0 focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ink focus-visible:outline-none"
-              >
-                {action.label}
-              </a>
+              <div className="va-reveal mt-9 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <HeroPrimary action={action} />
+                {secondary ? (
+                  <a
+                    href={secondary.href}
+                    className="va-underline inline-flex min-h-12 items-center font-body text-[14px] text-mist/80 transition-colors duration-200 hover:text-gold focus-visible:ring-2 focus-visible:ring-gold focus-visible:outline-none"
+                  >
+                    {secondary.label}
+                  </a>
+                ) : null}
+              </div>
             ) : null}
           </div>
           {plate ? <PortraitPlate image={plate} /> : null}
         </div>
       </div>
     </section>
+  );
+}
+
+function HeroPrimary({
+  action,
+}: {
+  action: { readonly href: string; readonly label: string };
+}): React.JSX.Element {
+  return (
+    <a
+      data-mega-cta="hero-primary"
+      href={action.href}
+      className="inline-flex min-h-12 max-w-full items-center rounded-sm bg-gold px-7 py-3 font-body text-[14px] leading-snug font-semibold text-ink transition-[background-color,transform] duration-200 hover:-translate-y-px hover:bg-gold-hover active:translate-y-0 focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ink focus-visible:outline-none"
+    >
+      {action.label}
+    </a>
   );
 }
 

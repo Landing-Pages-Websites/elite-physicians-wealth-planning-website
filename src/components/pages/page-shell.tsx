@@ -21,6 +21,7 @@ export function PageShell({
   omitHeadings,
   image,
   heroAction,
+  heroSecondary,
   closing,
   children,
 }: {
@@ -37,6 +38,8 @@ export function PageShell({
   /** A photograph the route owns (a team member's portrait) rather than the shared map's. */
   image?: HeroImage;
   heroAction?: { readonly href: string; readonly label: string };
+  /** A quieter second hero link, beside the primary action. */
+  heroSecondary?: { readonly href: string; readonly label: string };
   /** Replaces the shared CTA band: a page that closes on its own lead form. */
   closing?: ReactNode;
   children?: ReactNode;
@@ -56,6 +59,7 @@ export function PageShell({
         trail={trail}
         image={image ?? heroImageFor(page.slug)}
         action={heroAction}
+        secondary={heroSecondary}
       />
       {body.map((group, i) => (
         <PageSection
