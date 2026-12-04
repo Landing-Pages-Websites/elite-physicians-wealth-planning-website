@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { FormBand } from "@/components/pages/form-band";
 import { PageShell } from "@/components/pages/page-shell";
-import { getPage, metaTitle } from "@/lib/pages";
+import { getPage, metaTitle, type FormField } from "@/lib/pages";
 
 const ROUTE = "/contact";
 
@@ -15,6 +15,27 @@ const FINE_PRINT: readonly string[] = [
   "Please do not include sensitive personal, medical, tax, legal, or account information (Social Security numbers, account numbers, or health details) in this form.",
   "By submitting this form, you agree that Fiscal Vision Financial may contact you about your inquiry and provide educational communications. You may unsubscribe from email communications at any time. Submitting this form does not create an advisory relationship. Please do not submit sensitive personal, medical, tax, legal, or account information through this form."
 ];
+
+/**
+ * The client's tax planning build-out (2026-12-03): "Add Tax planning as a
+ * selectable topic on the contact form, but do not add a public tax return
+ * upload field." The other topics are the site's own service pillars, plus the
+ * "Referral partnership" option this page's own copy asks visitors to select.
+ */
+const TOPIC: FormField = {
+  name: "topic",
+  label: "Topic",
+  options: [
+    "Tax planning",
+    "Retirement planning",
+    "Wealth management",
+    "Practice & business planning",
+    "Legacy planning",
+    "Risk protection",
+    "Referral partnership",
+    "Something else",
+  ],
+};
 
 const PAGE = getPage(ROUTE);
 
@@ -40,6 +61,7 @@ export default function Page(): React.JSX.Element {
         submitLabel="Send message"
         intent="Website enquiry"
         fineprint={FINE_PRINT}
+        extraFields={[TOPIC]}
       />
     </PageShell>
   );

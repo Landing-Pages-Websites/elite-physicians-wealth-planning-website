@@ -44,6 +44,12 @@ const HERO_IMAGES: Readonly<Record<string, HeroImage>> = {
     src: "/images/design/a/06-white-coat-paths/practice-owner-meeting.jpg",
     alt: "Two practice partners working through paperwork at a desk",
   },
+  // Supplied with the client's tax planning build-out (2026-12-03) for this page.
+  "/physicians/tax-planning": {
+    src: "/images/tax-planning/physician-tax-planning-review.jpg",
+    alt: "A physician and tax planning professional review planning documents together at a desk.",
+    position: "62% 50%",
+  },
   "/our-process": {
     src: "/images/design/a/04-blueprint-rounds/desk-still-life.jpg",
     alt: "A physician's desk still life: stethoscope, pen and a closed notebook",

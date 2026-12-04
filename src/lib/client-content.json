@@ -2004,6 +2004,238 @@
       "disclosure": [
         "Insurance products and availability vary by state, carrier, underwriting, eligibility, and policy terms. Coverage descriptions are general and do not amend or replace any insurance contract. Policy forms, limits, exclusions, deductibles, and endorsements should be reviewed before coverage is purchased or changed. Professional liability and certain specialized coverages may be placed or serviced through appropriately licensed insurance professionals or carrier relationships."
       ]
+    },
+    "/physicians/tax-planning": {
+      "slug": "/physicians/tax-planning",
+      "title": "Tax Planning for Physicians",
+      "description": "Explore tax planning for physicians and medical professionals, coordinated with practice, retirement, and personal financial goals.",
+      "eyebrow": "Elite Physicians Wealth Planning",
+      "headline": "Tax planning for the financial life of a physician",
+      "lede": "Your income, practice decisions, retirement goals, and family priorities can change throughout the year. Elite Physicians Wealth Planning offers physician-focused tax planning through Fiscal Vision Financial Services, helping you review relevant decisions and coordinate next steps with your tax and legal professionals when appropriate.",
+      "sections": [
+        {
+          "eyebrow": null,
+          "heading": "Plan throughout the year",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Tax preparation organizes what has already happened. Tax planning looks ahead at decisions that may affect your broader financial picture. A planning conversation can help identify questions early and organize the information and professional input needed to evaluate them."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": null,
+          "heading": "Planning conversations for medical professionals",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Your situation may look different depending on how you earn income and how your practice is structured. Start with the path that best fits your work today."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": null,
+          "heading": "Physicians and medical professionals",
+          "level": 3,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Discuss compensation, bonuses, outside income, retirement savings, and how financial decisions connect with personal goals."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": null,
+          "heading": "Practice owners and partners",
+          "level": 3,
+          "href": "/physicians/tax-planning-practice-owners",
+          "pending": false,
+          "paras": [
+            "Discuss business income, ownership changes, retirement plan coordination, continuity, and how practice decisions connect with personal planning."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": null,
+          "heading": "A coordinated planning process",
+          "level": 2,
+          "href": "/physicians/tax-planning-process",
+          "pending": false,
+          "paras": [],
+          "items": [
+            "Understand your goals, income sources, practice situation, and planning questions.",
+            "Review the tax information and identify possible planning strategies for further evaluation.",
+            "Discuss relevant options, assumptions, tradeoffs, and professional coordination needed.",
+            "Agree on next steps, assign responsibilities, and revisit progress as circumstances change."
+          ],
+          "linkLabel": "See How the Process Works"
+        },
+        {
+          "eyebrow": null,
+          "heading": "Work with your professional team",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Tax planning can involve decisions that also affect tax return preparation, legal documents, employee benefits, or insurance. Fiscal Vision Financial Services can coordinate planning discussions with your CPA, enrolled agent, attorney, or other qualified professional when appropriate. Each professional remains responsible for advice and services within their role."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": null,
+          "heading": "Start with a tax planning conversation",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Tax planning services are provided by Fiscal Vision Financial Services."
+          ],
+          "items": [],
+          "isCta": true
+        }
+      ],
+      "sourceUrl": "client-drive:EPP website/tax strategies build out/Elite_Physicians_Tax_Planning_Website_Pages_and_Graphics.docx"
+    },
+    "/physicians/tax-planning-process": {
+      "slug": "/physicians/tax-planning-process",
+      "title": "Our Tax Planning Process for Physicians",
+      "description": "See how our physician tax planning process moves from goals and tax information to recommendations, coordinated next steps, and follow-up.",
+      "eyebrow": "A clear, coordinated process",
+      "headline": "From tax information to an organized plan of action",
+      "lede": "Tax planning is most useful when the analysis connects to decisions you can evaluate and next steps you can track. Our process brings your goals, tax information, and professional team into one planning conversation.",
+      "sections": [
+        {
+          "eyebrow": null,
+          "heading": "Four steps",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [],
+          "items": []
+        },
+        {
+          "eyebrow": "Step 1",
+          "heading": "Start with your situation",
+          "level": 3,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "We learn about your income, practice, priorities, timing, and the questions you want to address."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": "Step 2",
+          "heading": "Review the information",
+          "level": 3,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "After engagement, we review the relevant tax information and confirm key details before relying on any analysis."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": "Step 3",
+          "heading": "Evaluate possible strategies",
+          "level": 3,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "We discuss which planning ideas appear relevant, what assumptions they depend on, and what should be reviewed with your tax or legal professional."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": "Step 4",
+          "heading": "Coordinate and follow through",
+          "level": 3,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "We document agreed next steps, responsible parties, and timing, then revisit the plan as your circumstances change."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": null,
+          "heading": "What to expect",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [],
+          "items": [
+            "The recommendations depend on your individual facts, goals, and the information available.",
+            "Tax outcomes are not guaranteed. Any projections depend on stated assumptions and may change.",
+            "Some strategies require review or implementation by a CPA, enrolled agent, attorney, plan administrator, or other qualified professional.",
+            "We do not need tax returns or sensitive financial details through the public website form. Secure document instructions can be provided after the initial conversation."
+          ]
+        },
+        {
+          "eyebrow": null,
+          "heading": "A plan should lead to clear next steps",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Tax planning services are provided by Fiscal Vision Financial Services."
+          ],
+          "items": [],
+          "isCta": true
+        }
+      ],
+      "sourceUrl": "client-drive:EPP website/tax strategies build out/Elite_Physicians_Tax_Planning_Website_Pages_and_Graphics.docx"
+    },
+    "/physicians/tax-planning-practice-owners": {
+      "slug": "/physicians/tax-planning-practice-owners",
+      "title": "Tax Planning for Physician Practice Owners",
+      "description": "Coordinate tax planning conversations around physician practice income, ownership, retirement, and personal financial goals.",
+      "eyebrow": "For practice owners and partners",
+      "headline": "Connect practice decisions with your tax and personal financial plan",
+      "lede": "Practice ownership can affect more than business operations. Income, ownership changes, retirement planning, and a future transition may raise questions for both the practice and your household. Fiscal Vision Financial Services provides tax planning through the Elite Physicians Wealth Planning campaign, with coordination across your professional team when appropriate.",
+      "sections": [
+        {
+          "eyebrow": null,
+          "heading": "Topics to bring to a planning conversation",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [],
+          "items": [
+            "How business income and personal financial goals fit together.",
+            "Questions to discuss with your tax professional about practice structure or a potential change in ownership.",
+            "How retirement plan decisions may connect with your broader retirement and tax planning.",
+            "Planning considerations when adding a partner, changing roles, selling, or preparing for succession.",
+            "Which records, assumptions, or professional input are needed before evaluating an idea."
+          ]
+        },
+        {
+          "eyebrow": null,
+          "heading": "A team approach",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Practice-related tax decisions may involve your CPA or enrolled agent, attorney, benefits professional, plan administrator, or other specialists. We help organize the planning questions and coordinate appropriate follow-up. The professional responsible for each area should review and advise within that role."
+          ],
+          "items": []
+        },
+        {
+          "eyebrow": null,
+          "heading": "Bring your practice questions into the planning conversation",
+          "level": 2,
+          "href": null,
+          "pending": false,
+          "paras": [
+            "Tax planning services are provided by Fiscal Vision Financial Services."
+          ],
+          "items": [],
+          "isCta": true
+        }
+      ],
+      "sourceUrl": "client-drive:EPP website/tax strategies build out/Elite_Physicians_Tax_Planning_Website_Pages_and_Graphics.docx"
     }
   },
   "revisions": {
@@ -2100,6 +2332,22 @@
               "items": []
             }
           ]
+        },
+        {
+          "after": "Business Insurance & Risk Management",
+          "sections": [
+            {
+              "eyebrow": null,
+              "heading": "Tax Planning for Physician Practice Owners",
+              "level": 3,
+              "href": "/physicians/tax-planning-practice-owners",
+              "pending": false,
+              "paras": [
+                "Coordinate tax planning conversations around physician practice income, ownership, retirement, and personal financial goals."
+              ],
+              "items": []
+            }
+          ]
         }
       ]
     },
@@ -2136,6 +2384,22 @@
               "pending": false,
               "paras": [
                 "Review disability, life, long-term care, liability, and business continuity exposures."
+              ],
+              "items": []
+            }
+          ]
+        },
+        {
+          "before": "Each pillar connects to the others",
+          "sections": [
+            {
+              "eyebrow": null,
+              "heading": "Physician Tax Planning",
+              "level": 2,
+              "href": "/physicians/tax-planning",
+              "pending": false,
+              "paras": [
+                "Explore tax planning for physicians and medical professionals, coordinated with practice, retirement, and personal financial goals."
               ],
               "items": []
             }
@@ -2260,6 +2524,22 @@
               "items": []
             }
           ]
+        },
+        {
+          "after": "Business Insurance & Risk Management",
+          "sections": [
+            {
+              "eyebrow": null,
+              "heading": "Tax Planning for Physician Practice Owners",
+              "level": 3,
+              "href": "/physicians/tax-planning-practice-owners",
+              "pending": false,
+              "paras": [
+                "Coordinate tax planning conversations around physician practice income, ownership, retirement, and personal financial goals."
+              ],
+              "items": []
+            }
+          ]
         }
       ],
       "disclosure": [
@@ -2380,6 +2660,26 @@
           "label": "Get the guide"
         }
       }
+    },
+    "/physicians": {
+      "insert": [
+        {
+          "after": "Physicians Approaching Retirement",
+          "sections": [
+            {
+              "eyebrow": null,
+              "heading": "Physician Tax Planning",
+              "level": 2,
+              "href": "/physicians/tax-planning",
+              "pending": false,
+              "paras": [
+                "Explore tax planning for physicians and medical professionals, coordinated with practice, retirement, and personal financial goals."
+              ],
+              "items": []
+            }
+          ]
+        }
+      ]
     }
   }
 }
