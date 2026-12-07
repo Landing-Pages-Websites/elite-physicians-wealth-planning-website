@@ -1554,6 +1554,87 @@
         "items": []
       },
       {
+        "eyebrow": null,
+        "heading": "Questions Physicians Often Ask Before Choosing a Retirement Planning Advisor",
+        "level": 2,
+        "href": null,
+        "pending": false,
+        "paras": [
+          "Before you choose an advisor, it helps to understand what physician-focused retirement planning should cover. These questions can help you compare the planning process and prepare for a more useful first conversation.",
+          "Reviewed by Michael A. Epps, ChFC®, RICP® | Last reviewed December 7, 2026"
+        ],
+        "items": []
+      },
+      {
+        "eyebrow": null,
+        "heading": "What does financial advice for retirement planning include for physicians?",
+        "level": 3,
+        "href": null,
+        "pending": false,
+        "paras": [
+          "It should connect the accounts and decisions that shape your financial life: employer retirement plans, IRAs, brokerage accounts, practice interests, real estate, pensions, insurance, taxes, healthcare costs, family goals, and legacy priorities. A useful planning conversation should make the assumptions and decisions clear rather than promise a particular investment return or outcome."
+        ],
+        "items": []
+      },
+      {
+        "eyebrow": null,
+        "heading": "When should a physician begin retirement planning?",
+        "level": 3,
+        "href": null,
+        "pending": false,
+        "paras": [
+          "There is no single age that works for every physician. A good time to begin or update a plan is when your career, income, family, or practice situation changes, and well before you expect to stop practicing. Residents and early-career physicians may focus on building a savings and protection framework, while established physicians may need to coordinate income, taxes, investment risk, and the transition out of medicine."
+        ],
+        "items": []
+      },
+      {
+        "eyebrow": null,
+        "heading": "How does retirement planning change for practice owners and partners?",
+        "level": 3,
+        "href": null,
+        "pending": false,
+        "paras": [
+          "Practice ownership can add business valuation, succession timing, buy-sell arrangements, compensation, cash flow, employee benefits, and the eventual transition from practice income to retirement income. Retirement planning for an owner or partner should connect those business decisions with personal savings, taxes, family goals, and the timing of a potential sale or transition. Coordination with qualified tax and legal professionals may be important."
+        ],
+        "items": []
+      },
+      {
+        "eyebrow": null,
+        "heading": "What should I look for in a retirement planning advisor?",
+        "level": 3,
+        "href": null,
+        "pending": false,
+        "paras": [
+          "Look for an advisor who can explain how the process addresses physician compensation, multiple account types, practice or partnership interests, tax decisions, healthcare costs, and life after medicine. Ask how assumptions are documented, how often the plan is reviewed, and who coordinates with your other qualified professionals. You should receive an educational, transparent conversation rather than promises of returns or guaranteed results."
+        ],
+        "items": []
+      },
+      {
+        "eyebrow": null,
+        "heading": "How do taxes, healthcare, and retirement income fit together?",
+        "level": 3,
+        "href": null,
+        "pending": false,
+        "paras": [
+          "They are connected decisions. The timing and order of withdrawals from different accounts can affect taxable income, portfolio longevity, Medicare premiums, and the amount available for family or charitable goals. A retirement income plan should test reasonable assumptions, explain tradeoffs, and be updated as tax rules, healthcare needs, markets, and personal circumstances change."
+        ],
+        "items": [],
+        "after": [
+          "General references: For general information about retirement plans and Medicare costs, visit the IRS retirement plans and Medicare costs resources.",
+          "Educational information only. This information is not individualized tax, legal, or investment advice. Speak with qualified professionals about your circumstances."
+        ],
+        "inlineLinks": [
+          {
+            "label": "IRS retirement plans",
+            "href": "https://www.irs.gov/retirement-plans"
+          },
+          {
+            "label": "Medicare costs",
+            "href": "https://www.medicare.gov/basics/costs/medicare-costs"
+          }
+        ]
+      },
+      {
         "eyebrow": "Other Planning Pillars",
         "heading": "Each pillar connects to the others",
         "level": 2,
