@@ -261,7 +261,7 @@ function Subsection({ section }: { section: Section }): React.JSX.Element {
           ))}
         </ul>
       ) : null}
-      <AfterParas paras={section.after} size="m" />
+      <AfterParas paras={section.after} inlineLinks={section.inlineLinks} size="m" />
     </>
   );
 
