@@ -39,6 +39,20 @@ const TOPIC: FormField = {
 
 const PAGE = getPage(ROUTE);
 
+const CONTACT_PAGE_LD = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "@id": "https://elitephysicianswealthplanning.com/contact#contact-page",
+  url: "https://elitephysicianswealthplanning.com/contact",
+  name: "Elite Physicians Wealth Planning",
+  mainEntity: {
+    "@id": "https://elitephysicianswealthplanning.com/#organization",
+  },
+  publisher: {
+    "@id": "https://elitephysicianswealthplanning.com/#organization",
+  },
+} as const;
+
 export const metadata: Metadata = {
   title: metaTitle(PAGE),
   description: PAGE.description,
@@ -47,6 +61,11 @@ export const metadata: Metadata = {
 
 export default function Page(): React.JSX.Element {
   return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(CONTACT_PAGE_LD) }}
+      />
     <PageShell
       page={getPage(ROUTE)}
       omitHeadings={["Send a message", "Office"]}
@@ -64,5 +83,6 @@ export default function Page(): React.JSX.Element {
         extraFields={[TOPIC]}
       />
     </PageShell>
+    </>
   );
 }
