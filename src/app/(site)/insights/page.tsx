@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRightIcon } from "@/components/site/icons";
 import { PageCta } from "@/components/pages/page-cta";
 import { PageHero } from "@/components/pages/page-hero";
 import { heroImageFor } from "@/lib/hero-images";
@@ -78,6 +80,18 @@ export default function InsightsPage(): React.JSX.Element {
                 <p className="mt-3 font-body text-[11px] tracking-[0.18em] text-charcoal/55 uppercase">
                   In preparation
                 </p>
+                {entry.href && entry.linkLabel ? (
+                  <Link
+                    href={entry.href}
+                    className="group mt-3 inline-flex min-h-11 items-center gap-2.5 font-body text-[14px] font-semibold text-ink transition-colors duration-200 hover:text-gold-text focus-visible:ring-2 focus-visible:ring-gold focus-visible:outline-none"
+                  >
+                    <span className="va-underline">{entry.linkLabel}</span>
+                    <ArrowRightIcon
+                      aria-hidden="true"
+                      className="h-4 w-4 text-gold transition-transform duration-200 group-hover:translate-x-1"
+                    />
+                  </Link>
+                ) : null}
               </li>
             ))}
           </ul>
