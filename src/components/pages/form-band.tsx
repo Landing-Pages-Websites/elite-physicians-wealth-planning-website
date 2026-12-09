@@ -1,6 +1,7 @@
 import { StrategyCallForm, type FormDelivery } from "@/components/shared/strategy-call-form";
 import { BRAND, telHref } from "@/lib/content";
 import type { FormField } from "@/lib/pages";
+import type { ReactNode } from "react";
 
 /**
  * The lead-capture band for /schedule, /contact, /consultation and the gated
@@ -30,7 +31,7 @@ export function FormBand({
 }: {
   id: string;
   heading: string;
-  note: string;
+  note: ReactNode;
   intent: string;
   /** What this form's button does. Four pages share the form; three of them
       are not requesting a strategy call. */

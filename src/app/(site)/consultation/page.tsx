@@ -22,7 +22,21 @@ export default function Page(): React.JSX.Element {
       <FormBand
         id="consultation-form"
         heading="Request a private conversation."
-        note="A discovery discussion about your career stage, priorities, and the decisions in front of you. Submitting this form does not create an advisory relationship."
+        note={
+          <>
+            A discovery discussion about your career stage, priorities, and the decisions in front of you.
+            {" "}
+            Submitting this form does not create an advisory relationship. Already established in your
+            career? Explore{" "}
+            <a
+              href="/physicians/established"
+              className="underline underline-offset-4 transition-colors duration-200 hover:text-gold"
+            >
+              financial planning for established physicians
+            </a>
+            .
+          </>
+        }
         submitLabel="Request a conversation"
         intent="Private consultation request"
       />
